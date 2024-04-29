@@ -1,4 +1,3 @@
-# Home page
 ## Uploading a configuration file
 ![upload_config](https://github.com/lukkn/rocket_gui/assets/70594133/ba4f3f51-4521-49a0-9f29-ede2df95a571)
 Use the upload button to upload a config file, the uploaded file will be displayed on the page.
