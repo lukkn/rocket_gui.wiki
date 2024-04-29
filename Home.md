@@ -12,4 +12,8 @@ Welcome to the rocket_gui wiki!
 
 [Status Bar](https://github.com/lukkn/rocket_gui/wiki/Status-bar)
 
+[File Formatting](https://github.com/lukkn/rocket_gui/wiki/File-formatting)
+
+[Logs](https://github.com/lukkn/rocket_gui/wiki/Logs)
+
 # Technical Documentation
