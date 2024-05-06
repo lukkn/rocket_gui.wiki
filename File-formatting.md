@@ -17,9 +17,7 @@ The following are a list of permitted inputs for each column:
 
 * P and ID: _Any string_
 
-* Unit: Volts, PSI_S1k, PSI_H5k, PSI_M1k, PSI_M5k, Degrees C, C Internal, lbs_tank, lbs_engine, alt_ft, alt_hpa, alt_C, g_force, loop_ms, Rail_Voltage, 
-
-* Lora_Data, lbm_10k
+* Unit: Volts, PSI_S1k, PSI_H5k, PSI_M1k, PSI_M5k, Degrees C, C Internal, lbs_tank, lbs_engine, alt_ft, alt_hpa, alt_C, g_force, loop_ms, Rail_Voltage, Lora_Data, lbm_10k
 
 * Unpowered State: Open, Closed
 
