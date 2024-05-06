@@ -8,7 +8,7 @@ Use the nav bar to switch between displays of different sequences.
 
 ## Control buttons
 ![autosequence_buttons](https://github.com/lukkn/rocket_gui/assets/70594133/d85d178f-d670-41f2-91d6-cb13ebce4b69)
-Launch button executes the autosequence. Cancel button stops the execution. Abort button stop the autosequence and executes the abort sequence. Autosequence cannot be launched if there is no abort sequence uploaded, or if the stand is disarmed.
+Launch button executes the autosequence. Cancel button stops the execution. Abort button stops the autosequence and executes the abort sequence. Autosequence cannot be launched if there is no abort sequence uploaded, or if the stand is disarmed.
 
 ## Autosquence display
 ![autoseq_display](https://github.com/lukkn/rocket_gui/assets/70594133/44dfd376-9b5c-4727-a3eb-c4a3c0557a4e)
